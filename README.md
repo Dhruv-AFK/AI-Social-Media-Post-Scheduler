@@ -1,51 +1,46 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ✨ AETHER_POST — Hyper-Futuristic AI Social Media Scheduler
 
-## Environment Setup
+A premium, full-stack web application built with **Next.js 15 (App Router)**, **Tailwind CSS**, and the official **Google Gen AI SDK**. AETHER_POST leverages artificial intelligence to rapidly brainstorm social media concepts and inject them into an automated scheduling pipeline using the **Late API**. 
 
-Before running the development server, create a `.env.local` file in the root directory with the following environment variables:
+The interface features an immersive, sci-fi minimalist glassmorphic dashboard built inside an obsidian-dark space.
 
-```env
-# Late API Configuration (https://late.dev)
-LATE_API_KEY=your_late_api_key_here
-ACCOUNT_ID=your_twitter_account_id_here
+---
 
-# Gemini API Configuration (https://makersuite.google.com/app/apikey)
-GEMINI_API_KEY=your_gemini_api_key_here
-```
+## 🌌 Key Features
 
-See `.env.local.example` for a template.
+- **💡 Gemini Autonomous Core:** Uses Google's `gemini-2.5-flash` model via the official SDK to refine raw thoughts into highly engaging, 280-character post iterations optimized for X (Twitter).
+- **📅 Chronos Schedule Queue:** Hooks directly into the Late API (`getlate.dev`) to manage publishing timelines, supporting both instant delivery and strict date-time targeting.
+- **🛸 Sci-Fi Glassmorphism UI:** Designed with an obsidian backdrop (`bg-slate-950`), custom radial glows, and high-fidelity blurred interactive panel docks.
+- **🔒 Encapsulated Security Architecture:** Next.js Serverless API routes act as an encrypted barrier, ensuring your proprietary API keys (`GEMINI_API_KEY`, `LATE_API_KEY`) are hidden from public inspect tools.
+- **📡 Dynamic Micro-States:** Real-time character monitoring, automated client status notifications, and live pipeline sync actions.
 
-## Getting Started
+---
 
-First, run the development server:
+## 🛠️ System Stack
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **Framework:** Next.js 15 (App Router Core)
+- **Language:** TypeScript 5+
+- **Styling:** Tailwind CSS (Glassmorphism architecture)
+- **Vector Icons:** Lucide React
+- **AI Backend Engine:** `@google/genai` (Google AI Studio Link)
+- **Time/Scheduler Utility:** Day.js (UTC & timezone extension layers)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📂 File Architecture Mapping
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```text
+├── app/
+│   ├── api/
+│   │   ├── generate/
+│   │   │   └── route.ts       # Secure Gemini API compilation route
+│   │   └── post/
+│   │       └── route.ts       # Secure Late API interaction route
+│   ├── components/
+│   │   ├── NewPost.tsx        # Interactive AI prompt console & post manual edit grid
+│   │   └── PostsQueue.tsx     # Chronos chronological dispatch timeline monitor
+│   ├── layout.tsx             # System-wide dark viewport configurations
+│   └── page.tsx               # Monolithic dashboard controller & state-switching nexus
+├── .env.local                 # Local environment keys (Strictly Git-ignored)
+├── package.json               # Manifest scripts and core dependency tracking
+└── tailwind.config.ts         # Global visual utility customizations
