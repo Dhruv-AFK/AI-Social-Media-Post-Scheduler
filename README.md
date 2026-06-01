@@ -1,5 +1,20 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Environment Setup
+
+Before running the development server, create a `.env.local` file in the root directory with the following environment variables:
+
+```env
+# Late API Configuration (https://late.dev)
+LATE_API_KEY=your_late_api_key_here
+ACCOUNT_ID=your_twitter_account_id_here
+
+# Gemini API Configuration (https://makersuite.google.com/app/apikey)
+GEMINI_API_KEY=your_gemini_api_key_here
+```
+
+See `.env.local.example` for a template.
+
 ## Getting Started
 
 First, run the development server:
